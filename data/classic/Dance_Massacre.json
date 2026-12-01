@@ -25,6 +25,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-01",
+            "type": "moved",
+            "oldPlacement": 48,
+            "placement": 49,
+            "notes": "wave and also ufo was added above"
+        },
+        {
             "date": "2026-09-06",
             "type": "moved",
             "oldPlacement": 47,

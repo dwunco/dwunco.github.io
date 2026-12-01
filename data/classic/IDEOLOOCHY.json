@@ -24,6 +24,13 @@
         {
             "date": "2026-12-01",
             "type": "moved",
+            "oldPlacement": 221,
+            "placement": 222,
+            "notes": "wave and also ufo was added above"
+        },
+        {
+            "date": "2026-12-01",
+            "type": "moved",
             "oldPlacement": 220,
             "placement": 221,
             "notes": "Luster was added above"
