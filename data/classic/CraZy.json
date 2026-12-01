@@ -32,6 +32,13 @@
         {
             "date": "2026-12-01",
             "type": "moved",
+            "oldPlacement": 54,
+            "placement": 55,
+            "notes": "Necropolis was added above"
+        },
+        {
+            "date": "2026-12-01",
+            "type": "moved",
             "oldPlacement": 53,
             "placement": 54,
             "notes": "wave and also ufo was added above"

@@ -25,6 +25,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-01",
+            "type": "moved",
+            "oldPlacement": 35,
+            "placement": 36,
+            "notes": "Necropolis was added above"
+        },
+        {
             "date": "2026-09-06",
             "type": "moved",
             "oldPlacement": 34,
