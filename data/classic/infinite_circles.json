@@ -21,6 +21,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-01",
+            "type": "moved",
+            "oldPlacement": 168,
+            "placement": 169,
+            "notes": "Luster was added above"
+        },
+        {
             "date": "2026-10-24",
             "type": "moved",
             "oldPlacement": 167,

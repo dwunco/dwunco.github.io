@@ -1,0 +1,29 @@
+{
+    "name": "Luster",
+    "id": 70748539,
+    "author": "Hedgefox",
+    "creators": [
+        "Hedgefox"
+    ],
+    "verifier": "dwunco",
+    "verification": "https://youtu.be/fdc9W8q_NFM",
+    "percentToQualify": 100,
+    "password": "Free Copy",
+    "records": [],
+    "tags": [
+        "2.1",
+        "Long",
+        "Ship",
+        "Learny",
+        "Flow"
+    ],
+    "history": [
+        {
+            "date": "2026-12-01",
+            "type": "added",
+            "placement": 164,
+            "notes": "Luster added to the list"
+        }
+    ],
+    "rank": "beginner"
+}
