@@ -28,6 +28,13 @@
         {
             "date": "2026-12-01",
             "type": "moved",
+            "oldPlacement": 207,
+            "placement": 208,
+            "notes": "The Lost Existence was added above"
+        },
+        {
+            "date": "2026-12-01",
+            "type": "moved",
             "oldPlacement": 206,
             "placement": 207,
             "notes": "Necropolis was added above"
