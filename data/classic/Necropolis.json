@@ -9,7 +9,14 @@
     "verification": "https://youtu.be/mM5gMpD3EZY",
     "percentToQualify": 73,
     "password": "NA",
-    "records": [],
+    "records": [
+        {
+            "user": "dwunco",
+            "link": "https://youtu.be/null",
+            "percent": 100,
+            "hz": 288
+        }
+    ],
     "tags": [
         "1.8",
         "Long",
