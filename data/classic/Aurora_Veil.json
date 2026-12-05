@@ -14,6 +14,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-05",
+            "type": "moved",
+            "oldPlacement": 211,
+            "placement": 212,
+            "notes": "BRUTAL was added above"
+        },
+        {
             "date": "2026-12-01",
             "type": "moved",
             "oldPlacement": 210,

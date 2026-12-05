@@ -57,6 +57,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-05",
+            "type": "moved",
+            "oldPlacement": 126,
+            "placement": 127,
+            "notes": "BRUTAL was added above"
+        },
+        {
             "date": "2026-12-01",
             "type": "moved",
             "oldPlacement": 125,
