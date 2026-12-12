@@ -28,6 +28,13 @@
         {
             "date": "2026-12-12",
             "type": "moved",
+            "oldPlacement": 210,
+            "placement": 211,
+            "notes": "bb circles was added above"
+        },
+        {
+            "date": "2026-12-12",
+            "type": "moved",
             "oldPlacement": 209,
             "placement": 210,
             "notes": "moment was added above"
