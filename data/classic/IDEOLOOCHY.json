@@ -24,6 +24,13 @@
         {
             "date": "2026-12-13",
             "type": "moved",
+            "oldPlacement": 229,
+            "placement": 230,
+            "notes": "The Vault of Heaven was added above"
+        },
+        {
+            "date": "2026-12-13",
+            "type": "moved",
             "oldPlacement": 228,
             "placement": 229,
             "notes": "deadly clubstep easy was added above"
