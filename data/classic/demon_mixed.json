@@ -68,6 +68,20 @@
     ],
     "history": [
         {
+            "date": "2026-12-13",
+            "type": "moved",
+            "oldPlacement": 227,
+            "placement": 228,
+            "notes": "deadly clubstep easy was added above"
+        },
+        {
+            "date": "2026-12-13",
+            "type": "moved",
+            "oldPlacement": 226,
+            "placement": 227,
+            "notes": "Deadly ClubStep was added above"
+        },
+        {
             "date": "2026-12-12",
             "type": "moved",
             "oldPlacement": 225,
