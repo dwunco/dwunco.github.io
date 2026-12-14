@@ -24,6 +24,13 @@
         {
             "date": "2026-12-14",
             "type": "moved",
+            "oldPlacement": 106,
+            "placement": 107,
+            "notes": "Geometric Battle Jam was added above"
+        },
+        {
+            "date": "2026-12-14",
+            "type": "moved",
             "oldPlacement": 105,
             "placement": 106,
             "notes": "Top 5 levels was added above"
