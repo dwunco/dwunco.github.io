@@ -45,6 +45,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-15",
+            "type": "moved",
+            "oldPlacement": 147,
+            "placement": 148,
+            "notes": "dooMEd was added above"
+        },
+        {
             "date": "2026-12-14",
             "type": "moved",
             "oldPlacement": 146,

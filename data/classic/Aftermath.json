@@ -13,6 +13,13 @@
     "tags": [],
     "history": [
         {
+            "date": "2026-12-15",
+            "type": "moved",
+            "oldPlacement": 104,
+            "placement": 105,
+            "notes": "dooMEd was added above"
+        },
+        {
             "date": "2026-12-14",
             "type": "moved",
             "oldPlacement": 103,

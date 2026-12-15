@@ -33,6 +33,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-15",
+            "type": "moved",
+            "oldPlacement": 54,
+            "placement": 55,
+            "notes": "dooMEd was added above"
+        },
+        {
             "date": "2026-12-14",
             "type": "moved",
             "oldPlacement": 53,
