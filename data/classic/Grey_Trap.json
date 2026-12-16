@@ -20,6 +20,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-16",
+            "type": "moved",
+            "oldPlacement": 75,
+            "placement": 76,
+            "notes": "niwa was added above"
+        },
+        {
             "date": "2026-12-15",
             "type": "moved",
             "oldPlacement": 74,
