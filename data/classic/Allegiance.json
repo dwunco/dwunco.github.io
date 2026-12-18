@@ -28,6 +28,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-17",
+            "type": "moved",
+            "oldPlacement": 6,
+            "placement": 5,
+            "notes": "Tung Tung Sahurcles was moved down past this demon"
+        },
+        {
             "date": "2026-12-12",
             "type": "moved",
             "oldPlacement": 5,
