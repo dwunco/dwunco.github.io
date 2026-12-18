@@ -26,6 +26,13 @@
         {
             "date": "2026-12-18",
             "type": "moved",
+            "oldPlacement": 195,
+            "placement": 196,
+            "notes": "Sparkling Hope was added above"
+        },
+        {
+            "date": "2026-12-18",
+            "type": "moved",
             "oldPlacement": 194,
             "placement": 195,
             "notes": "pixel thingie was added above"
