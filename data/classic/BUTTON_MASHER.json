@@ -34,6 +34,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 186,
+            "placement": 187,
+            "notes": "Surrender was added above"
+        },
+        {
             "date": "2026-12-16",
             "type": "moved",
             "oldPlacement": 185,

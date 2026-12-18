@@ -1,0 +1,30 @@
+{
+    "name": "Surrender",
+    "id": 76837853,
+    "author": "Hydrocynic",
+    "creators": [
+        "Hydrocynic"
+    ],
+    "verifier": "dwunco",
+    "verification": "https://youtu.be/H4zs-kVZAEg",
+    "percentToQualify": 73,
+    "password": "122521",
+    "records": [],
+    "tags": [
+        "2.1",
+        "Long",
+        "Timings",
+        "High CPS",
+        "Fast-Paced",
+        "Chokepoints"
+    ],
+    "history": [
+        {
+            "date": "2026-12-18",
+            "type": "added",
+            "placement": 67,
+            "notes": "Surrender added to the list"
+        }
+    ],
+    "rank": "silver"
+}

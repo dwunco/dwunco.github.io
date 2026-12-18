@@ -20,6 +20,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 76,
+            "placement": 77,
+            "notes": "Surrender was added above"
+        },
+        {
             "date": "2026-12-16",
             "type": "moved",
             "oldPlacement": 75,
