@@ -25,6 +25,13 @@
     "records": [],
     "history": [
         {
+            "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 40,
+            "placement": 41,
+            "notes": "pixel thingie was added above"
+        },
+        {
             "date": "2026-12-16",
             "type": "moved",
             "oldPlacement": 39,

@@ -120,6 +120,13 @@
         {
             "date": "2026-12-18",
             "type": "moved",
+            "oldPlacement": 239,
+            "placement": 240,
+            "notes": "pixel thingie was added above"
+        },
+        {
+            "date": "2026-12-18",
+            "type": "moved",
             "oldPlacement": 238,
             "placement": 239,
             "notes": "LOCK IN was added above"

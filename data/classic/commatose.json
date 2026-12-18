@@ -32,6 +32,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 34,
+            "placement": 35,
+            "notes": "pixel thingie was added above"
+        },
+        {
             "date": "2026-12-16",
             "type": "moved",
             "oldPlacement": 33,
