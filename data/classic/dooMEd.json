@@ -20,6 +20,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 51,
+            "placement": 52,
+            "notes": "LOCK IN was added above"
+        },
+        {
             "date": "2026-12-16",
             "type": "moved",
             "oldPlacement": 50,

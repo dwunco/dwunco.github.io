@@ -53,6 +53,13 @@
         {
             "date": "2026-12-18",
             "type": "moved",
+            "oldPlacement": 155,
+            "placement": 156,
+            "notes": "LOCK IN was added above"
+        },
+        {
+            "date": "2026-12-18",
+            "type": "moved",
             "oldPlacement": 154,
             "placement": 155,
             "notes": "Surrender was added above"

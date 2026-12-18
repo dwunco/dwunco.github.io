@@ -21,6 +21,13 @@
     "history": [
         {
             "date": "2026-12-18",
+            "type": "moved",
+            "oldPlacement": 67,
+            "placement": 68,
+            "notes": "LOCK IN was added above"
+        },
+        {
+            "date": "2026-12-18",
             "type": "added",
             "placement": 67,
             "notes": "Surrender added to the list"
