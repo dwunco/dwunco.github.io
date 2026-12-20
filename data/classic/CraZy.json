@@ -30,6 +30,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-20",
+            "type": "moved",
+            "oldPlacement": 65,
+            "placement": 66,
+            "notes": "Death Sentence was added above"
+        },
+        {
             "date": "2026-12-18",
             "type": "moved",
             "oldPlacement": 64,

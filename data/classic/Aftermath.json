@@ -13,6 +13,13 @@
     "tags": [],
     "history": [
         {
+            "date": "2026-12-20",
+            "type": "moved",
+            "oldPlacement": 110,
+            "placement": 111,
+            "notes": "Death Sentence was added above"
+        },
+        {
             "date": "2026-12-18",
             "type": "moved",
             "oldPlacement": 109,
