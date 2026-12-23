@@ -21,6 +21,13 @@
         {
             "date": "2026-12-23",
             "type": "moved",
+            "oldPlacement": 11,
+            "placement": 12,
+            "notes": "Redemption was added above"
+        },
+        {
+            "date": "2026-12-23",
+            "type": "moved",
             "oldPlacement": 10,
             "placement": 11,
             "notes": "wires was added above"

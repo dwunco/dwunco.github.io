@@ -53,6 +53,13 @@
         {
             "date": "2026-12-23",
             "type": "moved",
+            "oldPlacement": 162,
+            "placement": 163,
+            "notes": "Redemption was added above"
+        },
+        {
+            "date": "2026-12-23",
+            "type": "moved",
             "oldPlacement": 161,
             "placement": 162,
             "notes": "Red World was added above"

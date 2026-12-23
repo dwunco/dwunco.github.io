@@ -25,6 +25,13 @@
         {
             "date": "2026-12-23",
             "type": "moved",
+            "oldPlacement": 13,
+            "placement": 14,
+            "notes": "Redemption was added above"
+        },
+        {
+            "date": "2026-12-23",
+            "type": "moved",
             "oldPlacement": 12,
             "placement": 13,
             "notes": "Wavetrip was added above"
