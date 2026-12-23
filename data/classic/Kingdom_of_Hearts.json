@@ -23,6 +23,13 @@
         {
             "date": "2026-12-23",
             "type": "moved",
+            "oldPlacement": 223,
+            "placement": 224,
+            "notes": "Red World was added above"
+        },
+        {
+            "date": "2026-12-23",
+            "type": "moved",
             "oldPlacement": 222,
             "placement": 223,
             "notes": "Wavetrip was added above"
