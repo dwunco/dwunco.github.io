@@ -25,6 +25,13 @@
         {
             "date": "2026-12-23",
             "type": "moved",
+            "oldPlacement": 47,
+            "placement": 48,
+            "notes": "Wavetrip was added above"
+        },
+        {
+            "date": "2026-12-23",
+            "type": "moved",
             "oldPlacement": 46,
             "placement": 47,
             "notes": "wires was added above"
