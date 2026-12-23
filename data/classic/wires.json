@@ -1,0 +1,30 @@
+{
+    "name": "wires",
+    "id": 95927040,
+    "author": "D3vilishark",
+    "creators": [
+        "D3vilishark"
+    ],
+    "verifier": "cookiedarookie",
+    "verification": "https://youtu.be/aD8TtHDsO8M",
+    "percentToQualify": 74,
+    "password": "Free Copy",
+    "records": [],
+    "tags": [
+        "2.1",
+        "XXL",
+        "Robot",
+        "Timings",
+        "Chokepoints",
+        "Nerve Control"
+    ],
+    "history": [
+        {
+            "date": "2026-12-23",
+            "type": "added",
+            "placement": 6,
+            "notes": "wires added to the list"
+        }
+    ],
+    "rank": "sapphire"
+}

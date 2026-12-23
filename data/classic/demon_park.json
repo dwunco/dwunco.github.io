@@ -27,6 +27,13 @@
     ],
     "history": [
         {
+            "date": "2026-12-23",
+            "type": "moved",
+            "oldPlacement": 169,
+            "placement": 170,
+            "notes": "wires was added above"
+        },
+        {
             "date": "2026-12-20",
             "type": "moved",
             "oldPlacement": 168,
